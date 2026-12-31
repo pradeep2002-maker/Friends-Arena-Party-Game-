@@ -1,0 +1,6 @@
+{
+  "name": "Friends Arena",
+  "description": "Real-time multiplayer party drawing and guessing game for 2-5 friends with Tamil Tanglish word packs, live canvas sync, chat guessing, and 3D champion trophy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
